@@ -1,0 +1,31 @@
+# Apache Airflow и основные зависимости
+apache-airflow==2.8.1
+apache-airflow-providers-postgres==5.8.0
+apache-airflow-providers-http==4.7.0
+apache-airflow-providers-email==1.5.0
+apache-airflow-providers-mongo==3.4.0
+
+# Дополнительные библиотеки для обработки данных
+pandas==2.1.4
+numpy==1.24.3
+openpyxl==3.1.2
+xlsxwriter==3.1.9
+
+# Библиотеки для работы с API
+requests==2.31.0
+urllib3==2.0.7
+
+# Библиотеки для логирования и мониторинга
+structlog==23.2.0
+
+# Библиотеки для работы с базами данных
+psycopg2-binary==2.9.9
+pymongo==4.6.1
+
+# Библиотеки для работы с файлами
+boto3==1.34.34  # для работы с S3
+reportlab==4.0.8  # для генерации PDF
+
+# Тестирование
+pytest==7.4.4
+pytest-airflow==0.1.0
